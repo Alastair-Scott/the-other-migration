@@ -1,0 +1,25 @@
+The Other Migration | Wildlife credits
+
+The following models and textures are licensed under Creative Commons
+Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+Wildebeest by hendrikReyneke
+https://sketchfab.com/3d-models/wildebeest-f01175538f7b4ffe8e2648d772e94c5c
+
+Gazelle by hendrikReyneke
+https://sketchfab.com/3d-models/gazelle-4afbf4bd95764e32b8a29168cb2549da
+
+Giraffe by SDPM Esare (sdpm)
+https://sketchfab.com/3d-models/giraffe-7c91bd719e594fcc930f3646db843265
+
+ELEPHANT by onderonvermez
+https://sketchfab.com/3d-models/elephant-93c389f9be37411c9ae4e97ef08bbeee
+
+The original GLBs were obtained via the Objaverse collection.
+https://huggingface.co/datasets/allenai/objaverse
+
+Game adaptations include mesh cleanup, new poses, rescaling, retopology,
+simplification for distance, baked ambient occlusion, recompressed maps,
+custom materials, procedural skin relief for the elephant and giraffe,
+procedural animation, calf variants and luminous markings.

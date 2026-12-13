@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" href="data:," />
+    <title>The Other Migration</title>
+  </head>
+  <body>
+    <main id="game" aria-label="The Other Migration"></main>
+    <div class="edges"></div>
+    <div id="touch" hidden>
+      <i></i><button id="notes" aria-label="Field journal">J</button
+      ><button id="pause" aria-label="Pause">Ⅱ</button>
+    </div>
+    <div id="message" role="status" hidden>
+      <strong></strong>
+      <p></p>
+    </div>
+    <div id="ending" hidden>The Other Migration</div>
+    <section id="cover">
+      <div class="heading">
+        <svg
+          viewBox="0 0 54 54"
+          width="45"
+          height="45"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <path
+            d="M12 50Q23 35 29 18M29 18Q18 14 17 4M29 18Q22 11 23 3M29 18Q27 9 30 2M29 18Q32 8 37 4M29 18Q37 10 44 10M29 18Q40 15 48 19M29 18Q42 19 48 26M29 18Q38 23 43 32M29 18Q34 27 36 33M29 18Q30 26 29 29"
+          />
+          <path fill="currentColor" d="M12 50Q11 46 21 38Q18 46 12 50" />
+        </svg>
+        <h1>The Other<br />Migration</h1>
+        <button id="enter" disabled>Preparing the plains</button>
+        <button id="read" hidden>Field journal</button>
+        <button id="restart" hidden>Begin again</button>
+        <p id="rendererWarning" role="status" hidden>
+          <strong>Software rendering detected</strong>
+          For smoother play, enable graphics acceleration in your browser settings and restart the browser.
+        </p>
+      </div>
+      <footer>
+        <span class="keys"
+          >WASD &nbsp; Walk &nbsp; · &nbsp; Mouse &nbsp; Look &nbsp; · &nbsp; Shift &nbsp; Run &nbsp; · &nbsp;
+          J &nbsp; Journal &nbsp; · &nbsp; Esc &nbsp; Pause</span
+        ><span class="mobile">Left thumb to walk &nbsp; · &nbsp; Drag to look</span>
+        <details id="settings">
+          <summary>Settings</summary>
+          <div class="mix">
+            <label
+              >Graphics<select id="quality">
+                <option value="custom">Custom</option>
+                <option value="ultra">Ultra</option>
+                <option value="high">High</option>
+                <option value="balanced">Balanced</option>
+                <option value="performance">Performance</option>
+              </select></label
+            >
+            <label
+              >Frame limit<select id="limit">
+                <option value="0">Unlimited</option>
+                <option value="30">30 FPS</option>
+                <option value="60">60 FPS</option>
+                <option value="90">90 FPS</option>
+                <option value="120">120 FPS</option>
+                <option value="144">144 FPS</option>
+                <option value="165">165 FPS</option>
+                <option value="240">240 FPS</option>
+              </select></label
+            >
+            <label
+              >Render scale <output>100%</output
+              ><input type="range" id="resolution" min="50" max="100" step="5" value="100"
+            /></label>
+            <label>Dynamic resolution<input id="dynamic" type="checkbox" checked /></label>
+            <label
+              >Target FPS<select id="target">
+                <option>30</option>
+                <option selected>60</option>
+                <option>90</option>
+                <option>120</option>
+                <option>144</option>
+                <option>165</option>
+                <option>240</option>
+              </select></label
+            >
+            <details id="advanced">
+              <summary>Advanced graphics</summary>
+              <div id="tuning"></div>
+            </details>
+            <label>Performance overlay<input id="overlay" type="checkbox" /></label>
+            <button id="benchmark" type="button" disabled>Run benchmark · ~50s</button>
+            <details>
+              <summary>Audio</summary>
+              <label>Master<input id="master" type="range" min="0" max="100" /></label>
+              <label>Music<input id="music" type="range" min="0" max="100" /></label>
+              <label>Sound effects<input id="effects" type="range" min="0" max="100" /></label>
+              <label>Ambience<input id="ambience" type="range" min="0" max="100" /></label>
+              <button id="mute">Sound on</button>
+            </details>
+            <label
+              >Engine<select id="engine">
+                <option value="auto">Automatic</option>
+                <option value="webgpu">Three.js WebGPU</option>
+                <option value="webgl">Three.js WebGL 2</option>
+              </select></label
+            >
+            <small id="engineNote"></small><small>Changing engine restarts the game.</small>
+            <small><a href="./wildlife/credits.txt" target="_blank" rel="noopener">Wildlife credits</a></small>
+          </div>
+        </details>
+      </footer>
+    </section>
+    <section id="journal" hidden>
+      <header>
+        <h2>Field journal</h2>
+        <button id="close">Return &nbsp; ×</button>
+      </header>
+      <div id="entries"></div>
+    </section>
+    <div id="telemetry" hidden></div>
+    <div id="progress" hidden><span></span> <button id="cancel">Cancel</button></div>
+    <section id="report" hidden>
+      <header>
+        <h2>Benchmark</h2>
+        <button id="return">Return ×</button>
+      </header>
+      <p id="summary"></p>
+      <div id="results"></div>
+      <p id="metadata"></p>
+      <label class="machine"
+        >Device label<input
+          id="machine"
+          type="text"
+          placeholder="Optional, e.g. MacBook Air M1"
+          maxlength="80"
+          autocomplete="off"
+      /></label>
+      <button id="copy">Copy results</button> <button id="download">Save JSON</button>
+      <button id="repeat">Run again</button>
+    </section>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

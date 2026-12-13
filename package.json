@@ -1,0 +1,16 @@
+{
+  "name": "the-other-migration",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "dependencies": { "three": "^0.187.0" },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.2"
+  }
+}

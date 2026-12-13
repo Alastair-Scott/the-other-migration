@@ -1,0 +1,9 @@
+Jacaranda Tree by Rico Cilliers, with guidance from Rob Tuytel
+https://polyhaven.com/a/jacaranda_tree
+Public domain under CC0
+https://polyhaven.com/license
+
+The 1K diffuse, opacity and ambient occlusion maps of the compound
+leaves were assembled on new woody twigs and rendered as a neutral
+foliage atlas in Blender. The acacia trunks use Poly Haven's Fever
+Tree Bark, credited in the materials directory.

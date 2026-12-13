@@ -1,0 +1,36 @@
+Poly Haven CC0 field scans
+https://polyhaven.com/license
+
+https://polyhaven.com/a/namaqualand_boulder_04
+Jenelle van Heerden
+
+https://polyhaven.com/a/namaqualand_boulder_06
+Greg Zaal, Jenelle van Heerden
+
+https://polyhaven.com/a/dead_tree_trunk_02
+Jenelle van Heerden, Rico Cilliers
+
+https://polyhaven.com/a/grass_medium_01
+Rob Tuytel, Rico Cilliers
+
+https://polyhaven.com/a/flower_ursinia
+Jenelle van Heerden, Rico Cilliers
+
+https://polyhaven.com/a/wild_rooibos_bush
+James Ray Cock, Jenelle van Heerden
+
+https://polyhaven.com/a/searsia_lucida
+James Ray Cock, Jenelle van Heerden
+
+https://polyhaven.com/a/fern_02
+Rob Tuytel, Rico Cilliers
+
+https://polyhaven.com/a/shrub_sorrel_01
+Rico Cilliers
+
+https://polyhaven.com/a/bark_debris_01
+Greg Zaal, Jenelle van Heerden
+
+Selected from the 1K glTF files. Blender generated lighter meshes for distant views.
+The WebP maps combine diffuse colour, ambient occlusion and normal detail,
+with cutout masks on the plants. Grass uses the dry diffuse variant.

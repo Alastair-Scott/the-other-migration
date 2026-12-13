@@ -1,0 +1,15 @@
+Diffuse, OpenGL normal and packed occlusion/roughness/metalness maps, 1K JPEG. Public domain under CC0.
+https://polyhaven.com/license
+
+Red Laterite Soil Stones by Amal Kumar
+https://polyhaven.com/a/red_laterite_soil_stones
+
+Fever Tree Bark by Dimitrios Savva
+https://polyhaven.com/a/fever_tree_bark
+
+Rock Boulder Dry by Dimitrios Savva and Rico Cilliers
+https://polyhaven.com/a/rock_boulder_dry
+
+Sky panoramas by Greg Zaal and Jarod Guest, CC0, 1920 x 960 PNG
+https://polyhaven.com/a/kloppenheim_06_puresky
+https://polyhaven.com/a/qwantani_night_puresky
